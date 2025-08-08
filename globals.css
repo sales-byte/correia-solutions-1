@@ -1,0 +1,6 @@
+html,body,#__next { height: 100%; }
+body { margin:0; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#f7fafc; color:#1a202c; }
+.container { max-width: 1000px; margin: 0 auto; padding: 24px; }
+.card { background: white; padding:18px; border-radius:8px; box-shadow: 0 4px 10px rgba(0,0,0,0.03); }
+button { cursor:pointer; }
+input,textarea { font-family: inherit; }
